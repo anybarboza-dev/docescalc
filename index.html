@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>DoceCalc Pro</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4E342E">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>🍬 DoceCalc Pro</h1>
+
+    <!-- RECEITAS SALVAS -->
+    <h2>📚 Minhas receitas</h2>
+    <div id="listaReceitas"></div>
+
+    <hr>
+
+    <label>Nome da receita</label>
+    <input id="nomeReceita" placeholder="Ex: Brigadeiro gourmet">
+
+    <h2>Ingredientes</h2>
+
+    <div class="ingredientes-header">
+        <span>Ingrediente</span>
+        <span>Unidade</span>
+        <span>Qtd usada</span>
+        <span>Qtd embalagem</span>
+        <span>Preço</span>
+    </div>
+
+    <div id="ingredientes"></div>
+
+    <button class="btn-sec" onclick="adicionarIngrediente()">
+        + Adicionar ingrediente
+    </button>
+
+    <h2>Configuração de venda</h2>
+
+    <label>Quantidade produzida</label>
+    <input id="qtdProduzida" type="number">
+
+    <label>Margem de lucro (%)</label>
+    <input id="lucro" type="number">
+
+    <button class="btn-main" onclick="calcularPreco()">
+        Calcular preço e salvar
+    </button>
+
+    <div id="resultado"></div>
+
+    <hr>
+
+    <!-- FINANCEIRO -->
+    <h2>💼 Financeiro</h2>
+
+    <input id="descMov" placeholder="Descrição">
+    <input id="valorMov" type="number" placeholder="Valor">
+
+    <select id="tipoMov">
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+    </select>
+
+    <button onclick="adicionarMovimento()">
+        Adicionar movimento
+    </button>
+
+    <h3>Resumo geral</h3>
+
+    <p>Entradas: R$ <span id="totalEntradas">0</span></p>
+    <p>Saídas: R$ <span id="totalSaidas">0</span></p>
+    <p>Lucro: R$ <span id="lucroTotal">0</span></p>
+
+    <h3>📊 Relatório do mês</h3>
+
+    <p>Entradas: R$ <span id="entradasMes">0</span></p>
+    <p>Saídas: R$ <span id="saidasMes">0</span></p>
+    <p>Lucro: R$ <span id="lucroMes">0</span></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

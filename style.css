@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #FFF3E0;
+}
+
+.app {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #4E342E;
+}
+
+h2 {
+    color: #4E342E;
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #D7A86E;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-main {
+    background: #4E342E;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-sec {
+    background: #D7A86E;
+    color: #4E342E;
+    font-weight: bold;
+}
+
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Ingredientes */
+
+.ingredientes-header {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.ingrediente {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr auto;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.remover {
+    background: #E53935;
+    color: white;
+    border-radius: 8px;
+    padding: 0 10px;
+}
+
+/* Lista de receitas */
+
+#listaReceitas div {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-small {
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-open {
+    background: #4E342E;
+    color: white;
+}
+
+.btn-delete {
+    background: #E53935;
+    color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+.ingredientes-header {
+    display: none;
+}
+
+.ingrediente {
+    grid-template-columns: 1fr;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.remover {
+    margin-top: 8px;
+}
+}

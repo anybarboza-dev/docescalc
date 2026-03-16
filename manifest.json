@@ -1,0 +1,15 @@
+{
+    "name": "DoceCalc Pro",
+    "short_name": "DoceCalc",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFF3E0",
+    "theme_color": "#4E342E",
+    "icons": [
+        {
+        "src": "icon.png",
+        "sizes": "512x512",
+        "type": "image/png"
+        }
+    ]
+}
